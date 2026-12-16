@@ -2,17 +2,17 @@
 > 🌐 Read this document in [Español](README.es.md)
 
 ## 1. Introduction and Scope
-This document describes the structure and key projection assumptions (drivers) of the three-statement financial model for The Kraft Heinz Company (KHC). This model was developed in Excel, using the [Annual Report Form 10-K 2025](KHC_Annual_Report_10K_2025.pdf?raw=true) submitted to the SEC as the single source of historical data for the 2023A-2025A period. Its purpose is to project the company's financial statements for five years (2026E-2030E), complying with FP&A standards and ensuring dynamic balance sheet reconciliation.
+This document describes the structure and key projection assumptions (drivers) of the three-statement financial model for The Kraft Heinz Company (KHC). This model was developed in Excel, using the [Annual Report Form 10-K 2025](data/KHC_Annual_Report_10K_2025.pdf?raw=true) submitted to the SEC as the single source of historical data for the 2023A-2025A period. Its purpose is to project the company's financial statements for five years (2026E-2030E), complying with FP&A standards and ensuring dynamic balance sheet reconciliation.
 
 [📥 **Download the Financial Model in Excel**](KHC_3-Statement_Financial_Model_2026E-2030E.xlsx?raw=true)
 
 ### Model Previews
 
-![Income Statement](IS_preview.png)
+![Income Statement](images/IS_preview.png)
 
-![Balance Sheet](BS_preview.png)
+![Balance Sheet](images/BS_preview.png)
 
-![Cash Flow Statement](CF_preview.png)
+![Cash Flow Statement](images/CF_preview.png)
 
 ## 2. Model Structure
 An integrated three-statement financial model was implemented, structured through logical Schedules and driver-based to project future performance based on historical trends, efficiency metrics, regulatory parameters, and normalization adjustments:
