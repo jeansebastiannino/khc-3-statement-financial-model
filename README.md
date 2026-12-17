@@ -4,7 +4,7 @@
 
 ## 1. Introduction and Scope
 
-This document describes the structure, key projection assumptions (drivers), and results of the three-statement financial model for **The Kraft Heinz Company (NASDAQ: KHC)**. This model was developed in **Excel**, using the [**Annual Report Form 10-K 2025**](data/KHC_Annual_Report_10K_2025.pdf?raw=true) submitted to the SEC (reported in $ millions) as the single source of historical data, covering **2023A–2025A** for the `Income Statement` and `Cash Flow Statement`, and **2024A–2025A** for the `Balance Sheet`. Its purpose is to build the operational and financial drivers to project the company's financial statements for five years (**2026E–2030E**) under a normalized base case, complying with **FP&A** standards and ensuring dynamic balance sheet reconciliation.
+This document describes the structure, key projection assumptions (drivers), and results of the three-statement financial model for **The Kraft Heinz Company (NASDAQ: KHC)**. This model was developed in **Excel**, using the [**Annual Report Form 10-K 2025**](data/KHC_Annual_Report_10K_2025.pdf?raw=true) submitted to the SEC (reported in $ millions) as the single source of historical data, covering **2023A–2025A** for the `Income Statement` and `Cash Flow Statement`, and **2024A–2025A** for the `Balance Sheet`. Its purpose is to establish the core drivers and accounting adjustments required to project the company's financial statements for five years (**2026E–2030E**) under a normalized base case, complying with **FP&A** standards and ensuring dynamic balance sheet reconciliation.
 
 [📥 **Download the Financial Model in Excel**](KHC_3-Statement_Financial_Model_2026E-2030E.xlsx?raw=true)
 
